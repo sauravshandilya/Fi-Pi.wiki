@@ -1,6 +1,6 @@
 Welcome to the Fi-Pi wiki!
 
-# Header 1 Introduction
+### Header 1 Introduction
 
 This project aims at controlling Firebird-V robot with Raspberry Pi.
 
