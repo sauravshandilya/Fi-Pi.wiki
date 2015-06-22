@@ -6,7 +6,7 @@ This project aims at controlling Firebird-V robot with Raspberry Pi.
 
 #### 2. Hardware Description 
 
-<red>Firebird-V ATmega2560 robot<\red>
+<red>Firebird-V ATmega2560 robot<red>
 Raspberry Pi 1
 USB cable
 
