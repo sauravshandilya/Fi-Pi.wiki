@@ -23,6 +23,7 @@ This project aims at controlling Firebird-V robot with Raspberry Pi.
 
 #### 5. Usage Instructions 
 Assuming: Raspberry Pi is connected to a Network along with PC/Laptop. 
+
 1. Download python and firebird code on PC/Laptop.
 2. Load firebird code on the robot
 3. From PC ping to raspberry pi - make sure ip address is correct
